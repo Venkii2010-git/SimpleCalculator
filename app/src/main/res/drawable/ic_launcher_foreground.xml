@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top-Left Tile (Dark Gray) + Plus Sign -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M34,30h16a4,4 0,0 1,4 4v16a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-16a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,37h2v10h-2zM37,41h10v2h-10z" />
+
+    <!-- Top-Right Tile (Dark Gray) + Minus Sign -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M62,30h16a4,4 0,0 1,4 4v16a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-16a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,41h10v2h-10z" />
+
+    <!-- Bottom-Left Tile (Dark Gray) + Multiply Sign -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M34,58h16a4,4 0,0 1,4 4v16a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-16a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.17,65.76 L42,68.59 L44.83,65.76 L46.24,67.17 L43.41,70 L46.24,72.83 L44.83,74.24 L42,71.41 L39.17,74.24 L37.76,72.83 L40.59,70 L37.76,67.17 Z" />
+
+    <!-- Bottom-Right Tile (Signature Amber) + Equals Sign -->
+    <path
+        android:fillColor="#FF9F0A"
+        android:pathData="M62,58h16a4,4 0,0 1,4 4v16a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-16a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,67h10v2h-10zM65,71h10v2h-10z" />
+</vector>
